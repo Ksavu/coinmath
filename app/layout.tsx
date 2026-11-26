@@ -21,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <nav>
             <Link href="/profit-calculator">Profit</Link>
             <Link href="/dca-calculator">DCA</Link>
+            <Link href="/liquidation-calculator">Leverage</Link>
           </nav>
         </header>
         <main>{children}</main>

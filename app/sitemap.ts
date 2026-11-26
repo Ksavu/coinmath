@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: SITE_URL, lastModified: now, priority: 1 },
     ...TOOLS.filter((t) => t.live).map((t) => ({ url: SITE_URL + t.href, lastModified: now, priority: 0.9 })),
-    ...["profit-calculator", "dca-calculator"].flatMap((tool) =>
+    ...["profit-calculator", "dca-calculator", "liquidation-calculator"].flatMap((tool) =>
       COINS.map((c) => ({ url: `${SITE_URL}/${tool}/${c.slug}`, lastModified: now, priority: 0.7 }))
     ),
   ];

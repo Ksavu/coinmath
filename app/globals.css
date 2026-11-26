@@ -80,3 +80,14 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px
 .chart .range { margin-left: auto; }
 .sw { display: inline-block; width: 14px; height: 0; vertical-align: middle; margin-right: 6px; border-top: 2px solid var(--accent); }
 .sw.dash { border-top: 2px dashed var(--muted); }
+
+.tabs { display: flex; gap: 4px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 4px; margin-bottom: 16px; }
+.tabs button, .seg button { flex: 1; background: none; border: 0; color: var(--muted); font: inherit; font-weight: 600; padding: 9px 10px; border-radius: 9px; cursor: pointer; }
+.tabs button.on { background: var(--card); color: var(--text); }
+.seg { display: flex; gap: 8px; margin-bottom: 14px; }
+.seg button { border: 1px solid var(--line); }
+.seg button.on.long { background: rgba(47, 209, 123, 0.12); border-color: var(--up); color: var(--up); }
+.seg button.on.short { background: rgba(255, 92, 108, 0.12); border-color: var(--down); color: var(--down); }
+.warn { color: #ffb020; background: rgba(255, 176, 32, 0.08); border: 1px solid rgba(255, 176, 32, 0.3); border-radius: 10px; padding: 10px 12px; margin: 14px 0 0; font-size: 14px; }
+nav { white-space: nowrap; }
+nav a { margin-left: 14px; }
