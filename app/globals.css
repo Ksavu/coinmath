@@ -68,3 +68,15 @@ dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 article p, article li { color: #c5cdd8; }
 
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; text-align: center; padding: 24px 16px; }
+
+.input select { flex: 1; min-width: 0; background: none; border: 0; color: var(--text); font-size: 17px; padding: 10px 12px; outline: none; appearance: none; }
+.input select option { background: var(--card); }
+.input input[type="date"] { color-scheme: dark; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.note { color: var(--muted); font-size: 12px; margin: 14px 0 0; }
+.chart { margin: 18px 0 6px; }
+.chart svg { width: 100%; height: 200px; display: block; }
+.chart figcaption { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); margin-top: 6px; }
+.chart .range { margin-left: auto; }
+.sw { display: inline-block; width: 14px; height: 0; vertical-align: middle; margin-right: 6px; border-top: 2px solid var(--accent); }
+.sw.dash { border-top: 2px dashed var(--muted); }

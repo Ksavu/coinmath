@@ -20,6 +20,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </Link>
           <nav>
             <Link href="/profit-calculator">Profit</Link>
+            <Link href="/dca-calculator">DCA</Link>
           </nav>
         </header>
         <main>{children}</main>
