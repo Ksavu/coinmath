@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { COINS, SITE_URL } from "@/lib/coins";
+import { COINS, STAKE_COINS, SITE_URL } from "@/lib/coins";
 import { TOOLS } from "@/lib/tools";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -10,5 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...["profit-calculator", "dca-calculator", "liquidation-calculator"].flatMap((tool) =>
       COINS.map((c) => ({ url: `${SITE_URL}/${tool}/${c.slug}`, lastModified: now, priority: 0.7 }))
     ),
+    ...STAKE_COINS.map((c) => ({ url: `${SITE_URL}/staking-calculator/${c.slug}`, lastModified: now, priority: 0.7 })),
   ];
 }

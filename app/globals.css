@@ -91,3 +91,11 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px
 .warn { color: #ffb020; background: rgba(255, 176, 32, 0.08); border: 1px solid rgba(255, 176, 32, 0.3); border-radius: 10px; padding: 10px 12px; margin: 14px 0 0; font-size: 14px; }
 nav { white-space: nowrap; }
 nav a { margin-left: 14px; }
+
+.tbl { width: 100%; border-collapse: collapse; margin: 16px 0 0; font-variant-numeric: tabular-nums; font-size: 15px; }
+.tbl th { text-align: left; color: var(--muted); font-weight: 500; font-size: 13px; border-bottom: 1px solid var(--line); padding: 8px 6px; }
+.tbl td { border-bottom: 1px solid var(--line); padding: 8px 6px; }
+.tbl th:not(:first-child), .tbl td:not(:first-child) { text-align: right; }
+.top { flex-wrap: wrap; gap: 8px; }
+nav { overflow-x: auto; max-width: 100%; }
+nav a:first-child { margin-left: 0; }
